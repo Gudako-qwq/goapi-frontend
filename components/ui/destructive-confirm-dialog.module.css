@@ -1,0 +1,46 @@
+.backdrop {
+  position: fixed;
+  z-index: 70;
+  inset: 0;
+  background: #18242c80;
+}
+
+.viewport {
+  position: fixed;
+  z-index: 71;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  padding: 1rem;
+}
+
+.popup {
+  display: grid;
+  gap: 0.85rem;
+  width: min(100%, 26rem);
+  padding: 1.25rem;
+  border: 1px solid var(--goapi-line);
+  border-radius: 12px;
+  background: var(--goapi-bg);
+  color: var(--goapi-ink);
+  box-shadow: 0 20px 70px #13294235;
+  overflow-wrap: anywhere;
+}
+
+.title {
+  font-size: 1.15rem;
+}
+
+.description {
+  color: var(--goapi-muted);
+  font-size: 0.9375rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  margin-top: 0.35rem;
+}

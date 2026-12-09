@@ -1,0 +1,90 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 6px;
+  padding: 0.15rem 0.4rem;
+  background: #eff3f7;
+  color: #3b536c;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.tag[data-kind="group"] {
+  background: #efedfa;
+  color: #514292;
+}
+
+.tag[data-kind="type"] {
+  background: var(--goapi-sky);
+  color: var(--goapi-blue);
+}
+
+.tag[data-kind="client-error"] {
+  background: #fff1d9;
+  color: #8a4813;
+}
+
+.tag[data-kind="server-error"] {
+  background: #fceced;
+  color: #9e3440;
+}
+
+.mono {
+  color: #3b536c;
+  font-size: 0.8125rem;
+}
+
+.tokens,
+.token {
+  display: inline-flex;
+  align-items: center;
+}
+
+.tokens {
+  gap: 0.55rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.token {
+  gap: 0.2rem;
+}
+
+.token svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.input,
+.cost {
+  color: #097654;
+}
+
+.output {
+  color: #654eb2;
+}
+
+.cost {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.latency {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: baseline;
+  gap: 0.1rem 0.55rem;
+  border-inline-start: 2px solid #5a94a0;
+  padding-inline-start: 0.55rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.latency dt {
+  color: var(--goapi-muted);
+  font-size: 0.75rem;
+}
+
+.latency dd {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}

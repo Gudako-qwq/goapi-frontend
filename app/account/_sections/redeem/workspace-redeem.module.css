@@ -1,0 +1,185 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.stack {
+  display: grid;
+  gap: 1.35rem;
+  width: min(100%, 42rem);
+  margin-inline: auto;
+}
+
+.stack > [data-slot="card"] {
+  --card-spacing: clamp(1rem, 2.5vw, 1.5rem);
+  border-radius: 16px;
+}
+
+.stack > .balanceCard {
+  background: linear-gradient(140deg, var(--goapi-blue), #123653);
+  color: white;
+}
+
+.balance {
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  padding-block: 0.5rem;
+  text-align: center;
+}
+
+.balanceIcon,
+.infoIcon,
+.activityIcon {
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.balanceIcon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 0.35rem;
+  background: #ffffff24;
+}
+
+.balanceIcon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.balance :is(h2, p) {
+  color: #e4edf7;
+  font-size: 0.875rem;
+}
+
+.balance strong {
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form label {
+  font-weight: 600;
+}
+
+.input {
+  position: relative;
+  margin-top: 0.35rem;
+}
+
+.input > svg {
+  position: absolute;
+  inset-inline-start: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--goapi-muted);
+  pointer-events: none;
+}
+
+.input > input {
+  min-height: 48px;
+  padding-inline-start: 2.5rem;
+}
+
+.form button {
+  min-height: 44px;
+}
+
+.hint {
+  margin-top: 0.3rem;
+  font-size: 0.8125rem;
+  color: var(--goapi-muted);
+}
+
+.notice,
+.stack > .infoCard {
+  background: var(--goapi-sky);
+  color: var(--goapi-blue);
+}
+
+.notice {
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+}
+
+.info {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.infoIcon,
+.activityIcon {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  background: #dae8f5;
+  color: var(--goapi-blue);
+}
+
+.infoIcon svg,
+.activityIcon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.info h2,
+.activityHeading h2 {
+  font-size: 1rem;
+}
+
+.info ul {
+  list-style: disc;
+  padding-inline-start: 1.15rem;
+  margin-top: 0.4rem;
+}
+
+.info li + li {
+  margin-top: 0.25rem;
+}
+
+.activityHeading {
+  border-bottom: 1px solid var(--goapi-line);
+  padding-bottom: 0.9rem;
+}
+
+.activities {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.activities li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.65rem;
+  align-items: center;
+  padding: 0.65rem;
+  background: #f6f8fb;
+  border-radius: 10px;
+}
+
+.activities time {
+  display: block;
+  color: var(--goapi-muted);
+  font-size: 0.8125rem;
+}
+
+.activities li > strong {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.empty {
+  padding-block: 1.15rem;
+  text-align: center;
+  color: var(--goapi-muted);
+}

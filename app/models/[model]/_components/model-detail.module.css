@@ -1,0 +1,11 @@
+.detailKeyButton[data-slot="button"] {
+  min-height: 44px;
+  padding-inline: 0.95rem;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+}
+
+.detailKeyButton[data-slot="button"] svg {
+  width: 18px;
+  height: 18px;
+}
